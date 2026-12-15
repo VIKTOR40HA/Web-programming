@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>News BG</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+  <header class="site-header">
+    <span class="logo" aria-hidden="true"></span>
+    <h1>NEWS BG</h1>
+  </header>
+
+  <nav class="main-nav" aria-label="Категории">
+    <a href="#">Politics</a>
+    <a href="#">Sport</a>
+    <a href="#">Technology</a>
+  </nav>
+
+  <main>
+    <section class="articles">
+      <article class="card card-1">
+        <h2>Article 1</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor</p>
+        <a class="btn" href="#">Read more</a>
+      </article>
+
+      <article class="card card-2">
+        <h2>Article 2</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt</p>
+        <a class="btn" href="#">Read more</a>
+      </article>
+    </section>
+
+    <section class="contact">
+      <h2>Contact us</h2>
+
+      <form action="#" method="post">
+        <input type="text" name="name" placeholder="Name" aria-label="Name">
+        <input type="email" name="email" placeholder="Email" aria-label="Email">
+        <input type="password" name="password" placeholder="Password" aria-label="Password">
+
+        <fieldset class="rating">
+          <legend>Rating:</legend>
+          <label><input type="radio" name="rating" value="1"> 1</label>
+          <label><input type="radio" name="rating" value="2"> 2</label>
+          <label><input type="radio" name="rating" value="3"> 3</label>
+          <label><input type="radio" name="rating" value="4"> 4</label>
+          <label><input type="radio" name="rating" value="5"> 5</label>
+        </fieldset>
+
+        <label class="recommend">
+          <input type="checkbox" name="recommend"> Would you recommend us?
+        </label>
+
+        <textarea name="message" rows="5" aria-label="Message"></textarea>
+
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© News Bg</p>
+    <p>Email: info@news.bg</p>
+    <p>Photos: Elijah Mears, Umberto / Unsplash</p>
+    <a class="btn top-btn" href="#top">Top</a>
+  </footer>
+
+</body>
+</html>
